@@ -2,6 +2,8 @@
 
 Site em português para divulgar o atendimento personalizado de Jean Kreuz em casamentos, eventos e aniversários. Estrutura inicial em React e Vite, com orçamento direto pelo WhatsApp.
 
+**[→ Ver site ao vivo](https://www.jeankreuz.com.br)**
+
 ## Desenvolvimento
 
 Requisito: Node.js 22.12 ou superior. O ambiente foi validado com Node.js 24.19 e npm 11.9.
